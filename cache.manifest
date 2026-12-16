@@ -1,0 +1,13 @@
+CACHE MANIFEST
+# v1.1
+
+CACHE:
+index.html
+style.css
+bg.jpg
+btc.jpg
+eth.jpg
+waves.svg
+
+NETWORK:
+*
